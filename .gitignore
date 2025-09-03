@@ -33,3 +33,8 @@ override.tf.json
 *.tfstate
 *.tfstate.*
 crash.log
+.DS_Store
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
